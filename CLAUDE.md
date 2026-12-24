@@ -12,7 +12,7 @@ A single static page, no build step, no framework: `index.html` + `style.css`, p
 - "De Sprong" → `/de-sprong`
 - "1001 Albums" → `/1001albums`
 - "Fietsen" → `/fietsen`
-- "Quiz" → `/quiz/` (image `img/quiz_klein.png`, trimmed + scaled from the gitignored source `img/quiz.png`)
+- "Quizzen met Ed" → `/quiz/` (image `img/quiz_klein.png`, trimmed + scaled from the gitignored source `img/quiz.png`)
 - "Strange Brew" → `/strangebrew/`
 - "Brood met Clau" → `/brood/`
 - "Snob 2000" → `/snob2000/`
