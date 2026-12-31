@@ -19,7 +19,7 @@ A single static page, no build step, no framework: `index.html` + `style.css`, p
 
 Tile images are shown at most 220px tall (`.tile-art`); make new ones about 440px tall (sharp on phones), transparent PNG.
 
-Design assets live in `img/`. Only `banner.png`, `fietsen_trans.png`, `sprong_klein_trans.png`, and `Strange Brew - logo.png` are used by the page and tracked in git — `img/Backup/`, `img/[Originals]/`, `banner_groot.png`, and the older standalone Strange Brew logo (`Strange Brew Logo - transparant.png`) are working/source files, gitignored.
+Design assets live in `img/`. Only `banner.png`, `fietsen_trans.png`, `sprong-logo-round.webp`, and `Strange Brew - logo.png` are used by the page and tracked in git — `img/Backup/`, `img/[Originals]/`, `banner_groot.png`, and the older standalone Strange Brew logo (`Strange Brew Logo - transparant.png`) are working/source files, gitignored.
 
 ## Local dev
 
